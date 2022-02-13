@@ -5,11 +5,13 @@ The paper can be found here:
 
 # Citation (LaTeX)
 Please use the following citation for LaTeX if you wish to cite my work
-@paper{SettlementGenerationSebac17,
+
+
+`@paper{SettlementGenerationSebac17,
 TITLE="Space segmentation and multiple autonomous agents: a Minecraft settlement generator",
 AUTHOR="Sebastian Christiansen",
 ORGANIZATION="University of Southern Denmark",
 ADDRESS="Odense",
 YEAR="2021"
-}
+}`
 
