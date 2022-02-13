@@ -15,8 +15,3 @@ ADDRESS="Odense",
 YEAR="2021"
 }`
 
-
-# Survey results
-The study included a survey for the purpose of publishing, the results of which can be found here: 
-[Questionnaire point scores.xlsx](https://github.com/Sebastianchr22/Minecraft-Settlement-Generation/files/8055390/Questionnaire.point.scores.xlsx) 
-
