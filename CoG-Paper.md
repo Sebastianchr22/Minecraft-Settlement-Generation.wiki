@@ -1,5 +1,5 @@
 # Download
-This paper is still being written.
+[Read the paper](https://easychair.org/proceedings/paper_download.cgi?a=28709941;kind=pdf;paper=581595)
 
 
 
@@ -8,8 +8,8 @@ Please use the following LaTeX citation template to cite my work
 
 
 `@paper{SettlementGenerationSebac17,
-TITLE="",
-AUTHOR="Sebastian Christiansen",
+TITLE="Space segmentation and multiple autonomous agents: a Minecraft settlement generator",
+AUTHOR="Sebastian Christiansen, Marco Scirea",
 ORGANIZATION="University of Southern Denmark",
 ADDRESS="Odense",
 YEAR="2022"
